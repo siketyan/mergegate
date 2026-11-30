@@ -32,7 +32,7 @@
     "@graphql-codegen/cli": "8.0.0",
     "@graphql-codegen/typescript": "7.0.1",
     "@graphql-codegen/typescript-operations": "7.0.3",
-    "@octokit/graphql-schema": "15.26.1",
+    "@octokit/graphql-schema": "16.0.0",
     "@types/node": "26.6.11",
     "@valibot/to-json-schema": "1.8.0",
     "graphql": "17.1.0",
