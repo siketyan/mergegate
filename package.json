@@ -25,7 +25,7 @@
     "@octokit/plugin-retry": "8.1.1",
     "@octokit/plugin-throttling": "11.0.5",
     "bottleneck": "2.19.5",
-    "valibot": "1.5.0",
+    "valibot": "1.6.0",
     "yaml": "2.9.1"
   },
   "devDependencies": {
@@ -34,12 +34,12 @@
     "@graphql-codegen/typescript-operations": "7.0.3",
     "@octokit/graphql-schema": "16.0.0",
     "@types/node": "26.6.11",
-    "@valibot/to-json-schema": "1.8.0",
+    "@valibot/to-json-schema": "1.8.1",
     "graphql": "17.1.0",
     "typescript": "7.0.2",
     "vite": "catalog:",
     "vite-plus": "catalog:",
-    "wrangler": "4.170.0"
+    "wrangler": "4.171.0"
   },
   "devEngines": {
     "packageManager": {
