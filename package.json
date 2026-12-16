@@ -30,8 +30,8 @@
   },
   "devDependencies": {
     "@graphql-codegen/cli": "8.0.0",
-    "@graphql-codegen/typescript": "7.0.1",
-    "@graphql-codegen/typescript-operations": "7.0.4",
+    "@graphql-codegen/typescript": "7.0.2",
+    "@graphql-codegen/typescript-operations": "7.0.5",
     "@octokit/graphql-schema": "16.0.0",
     "@types/node": "26.6.12",
     "@valibot/to-json-schema": "1.8.1",
