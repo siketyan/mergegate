@@ -25,7 +25,7 @@ jobs:
       # Sets up the vp CLI, the Node version and the package manager in one
       # step, so no setup-node or pnpm setup is needed. Pinned to an exact
       # version: the moving v1 tag stopped being updated at v1.15.0.
-      - uses: voidzero-dev/setup-vp@3496cbd4e491436c9ab28d631857a07692cf5a74 # v1.23.0
+      - uses: voidzero-dev/setup-vp@18364cd6654b7cbd8e66ce9e864c858e19681f28 # v1.23.1
         with:
           # No node-version: Vite+ resolves it from devEngines.runtime.
           cache: true
