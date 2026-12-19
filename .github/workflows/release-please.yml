@@ -28,7 +28,7 @@ jobs:
       # The release pull request is opened with GITHUB_TOKEN, so GitHub does not
       # run workflows on it — `CI / check` will not report there. mergegate is a
       # GitHub App rather than a workflow, so its own check is unaffected.
-      - uses: googleapis/release-please-action@551209b7dd10cb61b2fbcdce28aa097d1e689759 # v5.0.3
+      - uses: googleapis/release-please-action@27f1e904f8f8f51ba798e71484ab92895a74d0dc # v5.0.4
         with:
           target-branch: release
           config-file: release-please-config.json
