@@ -3,8 +3,8 @@ allowBuilds:
   esbuild: true
   workerd: true
 catalog:
-  vite: npm:@voidzero-dev/vite-plus-core@8.4.4000
-  vite-plus: 1.11.0
+  vite: npm:@voidzero-dev/vite-plus-core@8.4.4001
+  vite-plus: 1.11.1
 minimumReleaseAgeExclude:
   - miniflare@5.20260825.0-alpha
   - wrangler@4.126.0
