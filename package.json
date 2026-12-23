@@ -36,15 +36,15 @@
     "@types/node": "26.6.12",
     "@valibot/to-json-schema": "1.8.1",
     "graphql": "17.1.0",
-    "typescript": "7.0.2",
+    "typescript": "7.1.2",
     "vite": "catalog:",
     "vite-plus": "catalog:",
-    "wrangler": "4.175.0"
+    "wrangler": "4.176.2"
   },
   "devEngines": {
     "packageManager": {
       "name": "pnpm",
-      "version": "12.29.0",
+      "version": "12.30.1",
       "onFail": "download"
     },
     "runtime": {
