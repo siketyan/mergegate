@@ -39,7 +39,7 @@
     "typescript": "7.1.2",
     "vite": "catalog:",
     "vite-plus": "catalog:",
-    "wrangler": "4.176.2"
+    "wrangler": "4.177.0"
   },
   "devEngines": {
     "packageManager": {
